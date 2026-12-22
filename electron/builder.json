@@ -1,0 +1,30 @@
+{
+  "appId": "com.terraverse.game",
+  "productName": "TerraVerse",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/main.cjs",
+    "package.json",
+    "!node_modules/**/*"
+  ],
+  "extraMetadata": {
+    "name": "terraverse",
+    "main": "electron/main.cjs"
+  },
+  "asar": true,
+  "win": {
+    "target": [
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "signAndEditExecutable": false
+  },
+  "portable": {
+    "artifactName": "${productName}-${version}-win-x64.exe"
+  }
+}

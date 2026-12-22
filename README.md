@@ -83,3 +83,14 @@ npm run dev
 | `npm run preview` | Preview the production build locally |
 | `npm run lint` | Type-check the project with `tsc --noEmit` |
 | `npx tsx --test src/game/worldMath.test.ts src/game/progression.test.ts` | Run unit tests for world geometry, routing, AI traffic, and progression |
+
+## Windows Desktop Release (`.exe`)
+
+This repository includes an Electron wrapper (`electron/main.cjs`, `electron/builder.json`) and a GitHub Actions workflow (`.github/workflows/release-windows.yml`) that builds a standalone portable Windows x64 executable (`TerraVerse-<version>-win-x64.exe`) and uploads it to **GitHub Releases**.
+
+To publish a release on GitHub:
+
+1. Push this project to your GitHub repository.
+2. Either push a version tag (e.g., `git tag v1.0.0 && git push origin v1.0.0`), **or** go to **Actions → Build & Release Windows .exe → Run workflow** and enter a tag such as `v1.0.0`.
+3. When the workflow finishes, download the `.exe` from your repository's **Releases** page.
+
