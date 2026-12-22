@@ -1,0 +1,6 @@
+{
+  "name": "TerraVerse",
+  "description": "A procedural browser-based 3D open-world exploration and driving game featuring dynamic weather, day-night cycle, vehicles, landmarks, missions, and races.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
